@@ -1,0 +1,6 @@
+email_draft.txt
+*.o
+sieve2
+lloop4
+indep_sieve
+__pycache__/

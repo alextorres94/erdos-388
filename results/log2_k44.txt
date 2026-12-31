@@ -1,0 +1,28 @@
+k=44 m=22 D=1 b=1 a mod b=0 Mden=1 Mnum=9523819743096025762856778323083264
+x1=500000000000 X1=1000000000043 lmax=9523819743 eps_scaled=34187704488885 rootbounds={'Gup': (22, 146), 'Glo': (26, 190), 'Rlo': (26, 170)}
+python small-l part: l in [1,0] done, candidates []
+sieve DONE k=44 xlo=1 xhi=125000000000 primes=400 and=12 tested_after_and=22547064 survivors=0
+sieve DONE k=44 xlo=125000000001 xhi=250000000000 primes=400 and=12 tested_after_and=22540611 survivors=0
+sieve DONE k=44 xlo=250000000001 xhi=375000000000 primes=400 and=12 tested_after_and=22546915 survivors=0
+sieve DONE k=44 xlo=375000000001 xhi=500000000000 primes=400 and=12 tested_after_and=22551680 survivors=0
+  l-loop candidate CAND l=567520031 X=4096519118375 d=5534318776111: exact square? False
+  l-loop candidate CAND l=1507771529 X=2513262286182 d=660112059332: exact square? False
+  l-loop candidate CAND l=2285449301 X=2041360879213 d=18864083907805: exact square? False
+lloop DONE llo=1 lhi=2380954935 b=1 am=0 count=2380954935 exactpath=16997075 candidates=3
+  l-loop candidate CAND l=2854558985 X=1826568958316 d=21840241082896: exact square? False
+  l-loop candidate CAND l=3560545138 X=1635487900668 d=31983517775648: exact square? False
+  l-loop candidate CAND l=3712943186 X=1601571867332 d=26275926618400: exact square? False
+  l-loop candidate CAND l=3714826278 X=1601165887450 d=25070507611736: exact square? False
+  l-loop candidate CAND l=3769734457 X=1589462198914 d=19548247764708: exact square? False
+  l-loop candidate CAND l=4080512274 X=1527735741863 d=19489085395442: exact square? False
+  l-loop candidate CAND l=4240670829 X=1498608881357 d=15623499587957: exact square? False
+lloop DONE llo=2380954936 lhi=4761909871 b=1 am=0 count=2380954936 exactpath=7036459 candidates=7
+  l-loop candidate CAND l=4952905781 X=1386677759924 d=29179415587792: exact square? False
+  l-loop candidate CAND l=5010239197 X=1378720881665 d=10738923620061: exact square? False
+  l-loop candidate CAND l=5108324903 X=1365420212850 d=27203892534236: exact square? False
+  l-loop candidate CAND l=6031086116 X=1256631143091 d=660112059332: exact square? False
+  l-loop candidate CAND l=6126102190 X=1246847862078 d=32702016320696: exact square? False
+  l-loop candidate CAND l=6724612923 X=1190068439873 d=14769428271803: exact square? False
+lloop DONE llo=4761909872 lhi=7142864807 b=1 am=0 count=2380954936 exactpath=5371952 candidates=6
+lloop DONE llo=7142864808 lhi=9523819743 b=1 am=0 count=2380954936 exactpath=4624033 candidates=0
+RESULT k=44: no x>=1 with P_k(x)+1 a square  wall 35.7s

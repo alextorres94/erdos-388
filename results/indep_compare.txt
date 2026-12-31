@@ -1,0 +1,14 @@
+indep_l_30.txt: l in [1,148910850]  independent candidates 9, main-run candidates in range 9, identical: True, any square: False
+indep_l_34.txt: l in [1,150668311]  independent candidates 1, main-run candidates in range 1, identical: True, any square: False
+indep_l_38_a.txt: l in [1,8000000]  independent candidates 1, main-run candidates in range 1, identical: True, any square: False
+indep_l_38_b.txt: l in [52278222312,52286222312]  independent candidates 0, main-run candidates in range 0, identical: True, any square: False
+indep_l_38_c.txt: l in [104548444624,104556444624]  independent candidates 0, main-run candidates in range 0, identical: True, any square: False
+indep_l_42_a.txt: l in [1,4000000]  independent candidates 0, main-run candidates in range 0, identical: True, any square: False
+indep_l_42_b.txt: l in [261325535384,261329535384]  independent candidates 0, main-run candidates in range 0, identical: True, any square: False
+indep_l_42_c.txt: l in [522647070768,522651070768]  independent candidates 0, main-run candidates in range 0, identical: True, any square: False
+indep_l_44_a.txt: l in [1,2000000]  independent candidates 0, main-run candidates in range 0, identical: True, any square: False
+indep_l_44_b.txt: l in [4761909871,4763909871]  independent candidates 0, main-run candidates in range 0, identical: True, any square: False
+indep_l_44_c.txt: l in [9521819743,9523819743]  independent candidates 0, main-run candidates in range 0, identical: True, any square: False
+indep_l_48_a.txt: l in [1,2000000]  independent candidates 0, main-run candidates in range 0, identical: True, any square: False
+indep_l_48_b.txt: l in [32818121664,32820121664]  independent candidates 0, main-run candidates in range 0, identical: True, any square: False
+indep_l_48_c.txt: l in [65634243329,65636243329]  independent candidates 0, main-run candidates in range 0, identical: True, any square: False

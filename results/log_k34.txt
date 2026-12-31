@@ -1,0 +1,13 @@
+k=34 m=17 D=32768 b=2 a mod b=1 Mden=4 Mnum=24106929651874763711645868756607
+x1=100000000000 X1=200000000033 lmax=150668311 eps_scaled=1263152713667 rootbounds={'Gup': (18, 96), 'Glo': (22, 132), 'Rlo': (22, 116)}
+python small-l part: l in [1,0] done, candidates []
+sieve DONE k=34 xlo=1 xhi=25000000000 primes=400 and=12 tested_after_and=3191279 survivors=0
+sieve DONE k=34 xlo=25000000001 xhi=50000000000 primes=400 and=12 tested_after_and=3197380 survivors=0
+sieve DONE k=34 xlo=50000000001 xhi=75000000000 primes=400 and=12 tested_after_and=3189482 survivors=0
+sieve DONE k=34 xlo=75000000001 xhi=100000000000 primes=400 and=12 tested_after_and=3189313 survivors=0
+  l-loop candidate CAND l=12841781 X=685059550015 d=542714846293: exact square? False
+lloop DONE llo=1 lhi=37667077 b=2 am=1 count=18833539 adjust=1870 candidates=1
+lloop DONE llo=37667078 lhi=75334155 b=2 am=1 count=18833539 adjust=781 candidates=0
+lloop DONE llo=75334156 lhi=113001233 b=2 am=1 count=18833539 adjust=506 candidates=0
+lloop DONE llo=113001234 lhi=150668311 b=2 am=1 count=18833539 adjust=435 candidates=0
+RESULT k=34: no x>=1 with P_k(x)+1 a square  wall 6.5s

@@ -1,0 +1,22 @@
+# controls (2026-12-31)
+## sieve2 k=6 x<=10^5 (expect only x=2)
+SURV 2
+DONE k=6 xlo=1 xhi=100000 primes=400 and=16 tested_after_and=1 survivors=1
+## sieve2 k=4 x<=100 (expect every x)
+DONE k=4 xlo=1 xhi=100 primes=400 and=16 tested_after_and=100 survivors=100
+## indep_sieve k=6 x<=10^6
+SURV 2
+INDEP-SIEVE k=6 x in [1,1000000]: survivors 1 (primes 4001..4391)
+## lloop4 planted M = l0*X0^2 - 3, l0=123457, X0=987654321013 (expect CAND with d=3)
+CAND l=123457 X=987654321013 d=3
+DONE llo=123000 lhi=124000 b=1 am=0 count=1001 exactpath=3 candidates=1
+CAND l=123457 X=987654321013 d=3
+DONE llo=100000 lhi=200000 b=7 am=5 count=14286 exactpath=24 candidates=1
+## validate.py (k=6 identity at X=9; Lemma 1 numerically at random X >= X1)
+k=6 X=9 Y 568 D 2 N -7 L -63 b*T -63 l mod b 3 a mod b 3 bX|(a+L) True
+k 30 bounds hold on 200 random X >= X1; max position of T inside (hi->lo) interval: 0.5
+k 34 bounds hold on 200 random X >= X1; max position of T inside (hi->lo) interval: 0.5
+k 38 bounds hold on 200 random X >= X1; max position of T inside (hi->lo) interval: 0.5
+k 42 bounds hold on 200 random X >= X1; max position of T inside (hi->lo) interval: 0.5
+k 44 bounds hold on 200 random X >= X1; max position of T inside (hi->lo) interval: 0.5
+k 48 bounds hold on 200 random X >= X1; max position of T inside (hi->lo) interval: 0.5

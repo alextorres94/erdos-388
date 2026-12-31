@@ -1,0 +1,1 @@
+INDEP-L k=38 l in [104548444624,104556444624] step 4 residue 1: 2000000 values, 0 candidates

@@ -1,0 +1,12 @@
+k=36 m=18 D=1 b=1 a mod b=0 Mden=1 Mnum=206137003287393117076451328
+x1=200000000000 X1=400000000035 lmax=1289 eps_scaled=3045489 rootbounds={'Gup': (18, 106), 'Glo': (22, 144), 'Rlo': (22, 126)}
+python small-l part: l in [1,0] done, candidates []
+sieve DONE k=36 xlo=1 xhi=50000000000 primes=400 and=12 tested_after_and=8215439 survivors=0
+sieve DONE k=36 xlo=50000000001 xhi=100000000000 primes=400 and=12 tested_after_and=8210244 survivors=0
+sieve DONE k=36 xlo=100000000001 xhi=150000000000 primes=400 and=12 tested_after_and=8211456 survivors=0
+sieve DONE k=36 xlo=150000000001 xhi=200000000000 primes=400 and=12 tested_after_and=8204408 survivors=0
+lloop DONE llo=1 lhi=322 b=1 am=0 count=322 adjust=0 candidates=0
+lloop DONE llo=323 lhi=644 b=1 am=0 count=322 adjust=0 candidates=0
+lloop DONE llo=645 lhi=966 b=1 am=0 count=322 adjust=0 candidates=0
+lloop DONE llo=967 lhi=1289 b=1 am=0 count=323 adjust=0 candidates=0
+RESULT k=36: no x>=1 with P_k(x)+1 a square  wall 17.3s

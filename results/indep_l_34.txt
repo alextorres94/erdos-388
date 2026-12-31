@@ -1,0 +1,2 @@
+cand 12841781 685059550015 542714846293 not square
+INDEP-L k=34 l in [1,150668311] step 2 residue 1: 75334156 values, 1 candidates
