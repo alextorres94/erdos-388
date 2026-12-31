@@ -37,4 +37,4 @@ python3 code/run388b.py 42 33000000000000     # about 25 min on 4 cores
 
 Independent checks: `python3 code/indep_data.py k X1 > ind_k.json`, then `python3 code/indep_lloop.py k lo hi`. For the independent sieve, `gcc -O3 -o indep_sieve code/indep_sieve.c`, then `./indep_sieve k lo hi`. `code/crosscheck.sh`, `code/cmp_indep.py` and `code/targeted.py` reproduce the files in `results/`.
 
-**Status.** Submitted to Erdős Problem a Day on 31 Dec 2026; verdict pending.
+**Status.** VERIFIED (as a partial result) by Erdős Problem a Day on 31 Dec 2026, row [k6o0o1](https://erdosproblemaday.com/submission/k6o0o1). The referee recomputed the Runge data, proved Lemma 1 by root isolation and searched every x ≥ 1 for all six k with their own ℓ-loop and sieve. Their only remark was harmless: our ℓ upper limit is ⌊(M+ε)/X₁²⌋ + 1, so for k = 34 we test one ℓ more than they do.
