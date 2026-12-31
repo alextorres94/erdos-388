@@ -36,3 +36,5 @@ python3 code/run388b.py 42 33000000000000     # about 25 min on 4 cores
 (Run from a directory that contains the two binaries and `code/*.py`; the driver calls `./sieve2` and `./lloop4`.)
 
 Independent checks: `python3 code/indep_data.py k X1 > ind_k.json`, then `python3 code/indep_lloop.py k lo hi`. For the independent sieve, `gcc -O3 -o indep_sieve code/indep_sieve.c`, then `./indep_sieve k lo hi`. `code/crosscheck.sh`, `code/cmp_indep.py` and `code/targeted.py` reproduce the files in `results/`.
+
+**Status.** Submitted to Erdős Problem a Day on 31 Dec 2026; verdict pending.
